@@ -44,5 +44,4 @@ DebtBook
     │   ├── index.css
     │   └── main.jsx
     └── vite.config.js
-
 ```

@@ -151,6 +151,10 @@ export const DebtProvider = ({ children }) => {
         const status = await res.json();
         worker.token_manager({action: "store", token: status.access_token})
         window.location.reload()
+
+      } else {
+        worker.token_manager({action: "remove"});
+        window.location.replace('/login')
       }
 
     } else {
