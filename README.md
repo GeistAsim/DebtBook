@@ -45,3 +45,71 @@ DebtBook
     │   └── main.jsx
     └── vite.config.js
 ```
+
+## Get source code
+```
+git clone https://github.com/GeistAsim/DebtBook.git
+cd DebtBook/
+```
+
+## Prerequisites
+#### Tools needed
+- Python
+- Node.js
+- SQL DataBase
+- Docker (Optional)
+
+#### Envirnment variable
+.env file in both backend & frontend folders
+
+### backend .env
+```
+# Authentication Secrets
+SECRET_KEY=
+ALGORITHM=
+ACCESS_TOKEN_EXPIRE_MINUTES=
+
+# Server Configurations
+SERVER_PORT=8000
+SERVER_HOST=0.0.0.0
+SERVER_RELOAD=True
+
+DATABASE_URL="sqlite:///test.db"
+
+# frontend server connection
+self_connect=http://localhost:5173
+local_connect=
+global_connect=
+```
+
+### frontend .env
+```
+VITE_API=
+```
+
+## Running
+### Server
+```
+cd backend/
+python -m venv venv
+source venv/bin/activate       # Linux
+.\venv\Scripts\Activate.ps1    # Windows PowerShell 7
+python main.py
+```
+
+### Server with Docker
+```
+cd backend/
+docker-compose build --no-cache
+docker-compose up -d
+```
+
+### UI/UX
+```
+cd frontend/
+npm i
+npm run dev
+```
+
+### License
+License added soon....
