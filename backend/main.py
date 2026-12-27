@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 serverPort = int(os.getenv("SERVER_PORT"))
+serverReload = (os.getenv("SERVER_RELOAD")).capitalize()
 
 
 def main():
@@ -12,7 +13,7 @@ def main():
         app="app.app:app",
         host="0.0.0.0",
         port=serverPort,
-        reload=True
+        reload=serverReload
     )
 
 
