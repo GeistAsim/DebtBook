@@ -1,6 +1,7 @@
 import os
 import uvicorn
 from dotenv import load_dotenv
+from keep_alive import start_keep_alive
 
 load_dotenv()
 
@@ -18,4 +19,5 @@ def main():
 
 
 if __name__ == "__main__":
+    start_keep_alive()
     main()
